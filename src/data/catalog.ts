@@ -1,0 +1,758 @@
+import heroEditorialImg from '../assets/images/hero_zenvia_editorial_1798788948194.jpg';
+import ringsGoldImg from '../assets/images/category_rings_gold_1798788948529.jpg';
+import necklacesPendantImg from '../assets/images/category_necklaces_pendant_1798788948013.jpg';
+import earringsHoopsImg from '../assets/images/category_earrings_hoops_1798788947675.jpg';
+import braceletsCuffImg from '../assets/images/category_bracelets_cuff_1798788948130.jpg';
+import atelierPlatinumImg from '../assets/images/atelier_platinum_collection_1798788948937.jpg';
+
+import type {Category, Collection, Metal, Product} from '../types';
+
+export const HERO_IMAGE = heroEditorialImg;
+
+export const CATEGORIES: Array<{
+  name: Category;
+  tagline: string;
+  image: {src: string; alt: string; objectPosition?: string; scale?: number};
+}> = [
+  {
+    name: 'Rings',
+    tagline: 'Solitaires, pavé bands & architectural signets',
+    image: {
+      src: ringsGoldImg,
+      alt: '18k gold oval diamond solitaire ring and pavé eternity band on alabaster stone',
+      objectPosition: '50% 52%',
+    },
+  },
+  {
+    name: 'Necklaces',
+    tagline: 'Bezel pendants & fluid everyday chains',
+    image: {
+      src: necklacesPendantImg,
+      alt: 'Delicate champagne gold diamond bezel pendant necklace on travertine stone',
+      objectPosition: '50% 55%',
+    },
+  },
+  {
+    name: 'Earrings',
+    tagline: 'Sculptural huggies, pearl drops & diamond studs',
+    image: {
+      src: earringsHoopsImg,
+      alt: 'Brushed gold huggie hoop earrings and freshwater pearl drops on warm limestone',
+      objectPosition: '50% 58%',
+    },
+  },
+  {
+    name: 'Bracelets',
+    tagline: 'Hinged oval cuffs & seamless tennis lines',
+    image: {
+      src: braceletsCuffImg,
+      alt: 'Rose gold hinged cuff bracelet and diamond tennis bracelet on natural linen',
+      objectPosition: '50% 54%',
+    },
+  },
+];
+
+export const ALL_METALS: Metal[] = [
+  '18k Gold',
+  'Rose Gold',
+  'Sterling Silver',
+  'Platinum',
+];
+
+export const COLLECTIONS: Collection[] = [
+  {
+    slug: 'solstice-gold',
+    title: 'Solstice Gold',
+    subtitle: 'Brushed 18k yellow gold silhouettes',
+    description:
+      'Satin-finished solid gold forms inspired by late afternoon sunlight across honed travertine. Designed to layer effortlessly from morning to evening.',
+    pieceCount: 5,
+    image: {
+      src: heroEditorialImg,
+      alt: 'Solstice Gold solitaire ring and delicate chain necklace on sunlit travertine',
+      objectPosition: '54% 48%',
+    },
+    defaultMetal: '18k Gold',
+  },
+  {
+    slug: 'atelier-essentials',
+    title: 'Atelier Essentials',
+    subtitle: 'Refined daily staples',
+    description:
+      'Weightless foundations crafted for continuous wear—sleek bezels, balanced huggies, and supple box chains engineered with lifetime durability.',
+    pieceCount: 6,
+    image: {
+      src: necklacesPendantImg,
+      alt: 'Atelier Essentials diamond bezel pendant necklace draped across cream stone',
+      objectPosition: '50% 54%',
+    },
+  },
+  {
+    slug: 'celestial-pave',
+    title: 'Celestial Pavé',
+    subtitle: 'Micro-set conflict-free brilliance',
+    description:
+      'Hand-selected F–G color, VS clarity diamonds set in delicate shared prongs that maximize light return without visual bulk.',
+    pieceCount: 4,
+    image: {
+      src: braceletsCuffImg,
+      alt: 'Celestial Pavé rose gold tennis bracelet and slim hinged cuff on linen',
+      objectPosition: '52% 55%',
+    },
+    defaultMetal: 'Rose Gold',
+  },
+  {
+    slug: 'heirloom-platinum',
+    title: 'Heirloom Platinum',
+    subtitle: 'Cool luminous precision',
+    description:
+      'Hypoallergenic 950 platinum and high-polish 925 sterling silver sculpted with clean architectural lines for modern minimalism.',
+    pieceCount: 4,
+    image: {
+      src: atelierPlatinumImg,
+      alt: 'Platinum bezel solitaire ring, sterling silver sculptural band, and diamond studs',
+      objectPosition: '50% 50%',
+    },
+    defaultMetal: 'Platinum',
+  },
+];
+
+export const PRODUCTS: Product[] = [
+  {
+    id: 'znv-01',
+    slug: 'aurelia-oval-solitaire-ring',
+    name: 'Aurelia Oval Solitaire',
+    category: 'Rings',
+    metal: '18k Gold',
+    availableMetals: ['18k Gold', 'Platinum', 'Rose Gold'],
+    price: 1280,
+    inStock: true,
+    tag: 'Best Seller',
+    signatureGroups: ['Best Sellers', 'Minimalist Essentials'],
+    collections: ['solstice-gold', 'atelier-essentials'],
+    featuredRank: 1,
+    sizes: ['5', '6', '7', '8', '9'],
+    sizeLabel: 'Ring Size (US)',
+    primaryImage: {
+      src: ringsGoldImg,
+      alt: 'Aurelia Oval Solitaire ring in 18k yellow gold on alabaster stone',
+      objectPosition: '46% 44%',
+      scale: 1.06,
+    },
+    secondaryImage: {
+      src: heroEditorialImg,
+      alt: 'Aurelia solitaire styling beside delicate gold chain on travertine',
+      objectPosition: '52% 44%',
+      scale: 1.15,
+    },
+    gallery: [
+      {
+        src: ringsGoldImg,
+        alt: 'Aurelia Oval Solitaire front profile',
+        objectPosition: '46% 44%',
+        scale: 1.06,
+      },
+      {
+        src: heroEditorialImg,
+        alt: 'Aurelia Oval Solitaire editorial travertine view',
+        objectPosition: '52% 44%',
+        scale: 1.15,
+      },
+      {
+        src: atelierPlatinumImg,
+        alt: 'Alternate cool metal finish reference',
+        objectPosition: '30% 52%',
+        scale: 1.25,
+      },
+    ],
+    shortDescription: 'Satin-brushed 18k gold band cradling a 0.90ct oval lab-grown diamond.',
+    description:
+      'Hand-finished with a whisper-soft brushed shank and four sculpted talon prongs, the Aurelia Oval Solitaire allows light to enter from every angle while sitting low enough for effortless stacking.',
+    specs: {
+      material: 'Solid 18k Recycled Yellow Gold',
+      stone: '0.90ct Oval Diamond · F Color · VS1',
+      dimensions: '1.8mm band width · 5.4mm gallery height',
+      weight: '3.2g (Size 6)',
+      origin: 'Conflict-free · Finished in Antwerp',
+    },
+  },
+  {
+    id: 'znv-02',
+    slug: 'lumiere-bezel-pendant',
+    name: 'Lumière Bezel Pendant',
+    category: 'Necklaces',
+    metal: '18k Gold',
+    availableMetals: ['18k Gold', 'Rose Gold', 'Platinum'],
+    price: 690,
+    inStock: true,
+    tag: 'Best Seller',
+    signatureGroups: ['Best Sellers', 'Minimalist Essentials'],
+    collections: ['solstice-gold', 'atelier-essentials'],
+    featuredRank: 2,
+    sizes: ['16"', '18"', '20"'],
+    sizeLabel: 'Chain Length',
+    primaryImage: {
+      src: necklacesPendantImg,
+      alt: 'Lumière Bezel Pendant in 18k champagne gold on cream travertine',
+      objectPosition: '52% 54%',
+    },
+    secondaryImage: {
+      src: heroEditorialImg,
+      alt: 'Lumière fine chain draped softly along carved stone',
+      objectPosition: '58% 72%',
+      scale: 1.25,
+    },
+    gallery: [
+      {
+        src: necklacesPendantImg,
+        alt: 'Lumière Bezel Pendant studio macro view',
+        objectPosition: '52% 54%',
+      },
+      {
+        src: heroEditorialImg,
+        alt: 'Lumière pendant styled with gold solitaire',
+        objectPosition: '58% 72%',
+        scale: 1.25,
+      },
+    ],
+    shortDescription: 'Floating 0.35ct round diamond suspended on a diamond-cut box chain.',
+    description:
+      'Designed as a second-skin heirloom, the Lumière Bezel Pendant wraps a luminous round brilliant diamond in a seamless 18k gold rim that never snags on knitwear or silk.',
+    specs: {
+      material: 'Solid 18k Champagne Gold',
+      stone: '0.35ct Round Brilliant Diamond · F Color · VS2',
+      dimensions: '5.6mm pendant diameter · 0.9mm box chain',
+      weight: '2.4g (18" length)',
+      origin: 'Conflict-free · Finished in Milan',
+    },
+  },
+  {
+    id: 'znv-03',
+    slug: 'solstice-brushed-huggies',
+    name: 'Solstice Brushed Huggies',
+    category: 'Earrings',
+    metal: '18k Gold',
+    availableMetals: ['18k Gold', 'Rose Gold', 'Sterling Silver'],
+    price: 340,
+    inStock: true,
+    tag: 'New Arrival',
+    isNew: true,
+    signatureGroups: ['Best Sellers', 'New Arrivals', 'Minimalist Essentials'],
+    collections: ['solstice-gold', 'atelier-essentials'],
+    featuredRank: 3,
+    sizes: ['10mm', '12mm'],
+    sizeLabel: 'Inner Diameter',
+    primaryImage: {
+      src: earringsHoopsImg,
+      alt: 'Solstice Brushed Huggies in satin 18k gold on warm limestone',
+      objectPosition: '28% 58%',
+      scale: 1.22,
+    },
+    secondaryImage: {
+      src: earringsHoopsImg,
+      alt: 'Solstice gold huggies full limestone composition',
+      objectPosition: '46% 58%',
+      scale: 1.0,
+    },
+    gallery: [
+      {
+        src: earringsHoopsImg,
+        alt: 'Solstice Brushed Huggies macro close-up',
+        objectPosition: '28% 58%',
+        scale: 1.22,
+      },
+      {
+        src: earringsHoopsImg,
+        alt: 'Solstice Brushed Huggies paired view',
+        objectPosition: '46% 58%',
+        scale: 1.0,
+      },
+    ],
+    shortDescription: 'Architectural satin-finished hinged hoops engineered with an invisible click closure.',
+    description:
+      'Subtle hand-brushed textures catch warm daylight differently than high-polish gold. Hollow-formed for all-day weightlessness with a crisp audible snap closure.',
+    specs: {
+      material: 'Solid 18k Recycled Yellow Gold',
+      dimensions: '3.6mm tube thickness · 10mm or 12mm inner',
+      weight: '3.1g per pair',
+      origin: 'Finished in Florence',
+    },
+  },
+  {
+    id: 'znv-04',
+    slug: 'celeste-diamond-tennis-bracelet',
+    name: 'Celeste Tennis Bracelet',
+    category: 'Bracelets',
+    metal: 'Rose Gold',
+    availableMetals: ['Rose Gold', '18k Gold', 'Platinum'],
+    price: 2150,
+    inStock: true,
+    tag: 'Limited Run',
+    signatureGroups: ['Best Sellers'],
+    collections: ['celestial-pave'],
+    featuredRank: 4,
+    sizes: ['6.25"', '6.75"', '7.25"'],
+    sizeLabel: 'Wrist Fit',
+    primaryImage: {
+      src: braceletsCuffImg,
+      alt: 'Celeste Rose Gold diamond tennis bracelet on natural linen',
+      objectPosition: '50% 62%',
+      scale: 1.22,
+    },
+    secondaryImage: {
+      src: braceletsCuffImg,
+      alt: 'Celeste tennis bracelet layered with rose gold oval cuff',
+      objectPosition: '50% 50%',
+      scale: 1.0,
+    },
+    gallery: [
+      {
+        src: braceletsCuffImg,
+        alt: 'Celeste Tennis Bracelet detailed stone setting',
+        objectPosition: '50% 62%',
+        scale: 1.22,
+      },
+      {
+        src: braceletsCuffImg,
+        alt: 'Celeste Tennis Bracelet styled beside hinged cuff',
+        objectPosition: '50% 50%',
+        scale: 1.0,
+      },
+    ],
+    shortDescription: 'Continuous river of 3.00ctw matched round diamonds articulated in low-profile rose gold.',
+    description:
+      'Every link is individually articulated so the bracelet drapes smoothly around the wrist without flipping. Finished with a concealed double-safety box clasp.',
+    specs: {
+      material: 'Solid 18k Rose Gold',
+      stone: '3.00ctw Round Diamonds · F–G Color · VS',
+      dimensions: '2.4mm width · flush box clasp',
+      weight: '8.9g (6.75" length)',
+      origin: 'Conflict-free · Finished in Antwerp',
+    },
+  },
+  {
+    id: 'znv-05',
+    slug: 'vesper-platinum-bezel-ring',
+    name: 'Vesper Platinum Bezel Ring',
+    category: 'Rings',
+    metal: 'Platinum',
+    availableMetals: ['Platinum', '18k Gold', 'Sterling Silver'],
+    price: 1490,
+    inStock: true,
+    tag: 'New Arrival',
+    isNew: true,
+    signatureGroups: ['New Arrivals', 'Minimalist Essentials'],
+    collections: ['heirloom-platinum', 'atelier-essentials'],
+    featuredRank: 5,
+    sizes: ['5', '6', '7', '8', '9'],
+    sizeLabel: 'Ring Size (US)',
+    primaryImage: {
+      src: atelierPlatinumImg,
+      alt: 'Vesper Platinum Bezel Ring with round brilliant diamond on warm stone',
+      objectPosition: '28% 52%',
+      scale: 1.24,
+    },
+    secondaryImage: {
+      src: atelierPlatinumImg,
+      alt: 'Vesper ring within the full Heirloom Platinum suite',
+      objectPosition: '50% 50%',
+      scale: 1.0,
+    },
+    gallery: [
+      {
+        src: atelierPlatinumImg,
+        alt: 'Vesper Platinum Bezel Ring macro view',
+        objectPosition: '28% 52%',
+        scale: 1.24,
+      },
+      {
+        src: atelierPlatinumImg,
+        alt: 'Vesper ring styled with sculptural silver band',
+        objectPosition: '50% 50%',
+        scale: 1.0,
+      },
+    ],
+    shortDescription: 'Sleek full-bezel solitaire sculpted in weighty hypoallergenic 950 platinum.',
+    description:
+      'Clean geometry defines the Vesper. A mirror-polished platinum collar encases a 0.80ct round diamond for maximum protection and quiet modernist presence.',
+    specs: {
+      material: 'Solid 950 Platinum',
+      stone: '0.80ct Round Brilliant Diamond · E Color · VVS2',
+      dimensions: '2.2mm band width · 4.1mm low profile',
+      weight: '5.6g (Size 6)',
+      origin: 'Conflict-free · Finished in Zurich',
+    },
+  },
+  {
+    id: 'znv-06',
+    slug: 'marea-pearl-drop-earrings',
+    name: 'Marea Pearl Drops',
+    category: 'Earrings',
+    metal: '18k Gold',
+    availableMetals: ['18k Gold', 'Sterling Silver'],
+    price: 295,
+    inStock: true,
+    tag: 'New Arrival',
+    isNew: true,
+    signatureGroups: ['New Arrivals'],
+    collections: ['solstice-gold', 'atelier-essentials'],
+    featuredRank: 6,
+    sizes: ['One Size (18mm drop)'],
+    sizeLabel: 'Drop Length',
+    primaryImage: {
+      src: earringsHoopsImg,
+      alt: 'Marea freshwater pearl drop earrings on warm stone plinth',
+      objectPosition: '76% 56%',
+      scale: 1.25,
+    },
+    secondaryImage: {
+      src: earringsHoopsImg,
+      alt: 'Marea pearl drops beside brushed gold huggies',
+      objectPosition: '52% 56%',
+      scale: 1.0,
+    },
+    gallery: [
+      {
+        src: earringsHoopsImg,
+        alt: 'Marea Pearl Drops close-up view',
+        objectPosition: '76% 56%',
+        scale: 1.25,
+      },
+      {
+        src: earringsHoopsImg,
+        alt: 'Marea Pearl Drops full stone composition',
+        objectPosition: '52% 56%',
+        scale: 1.0,
+      },
+    ],
+    shortDescription: 'Removable luminous freshwater pearl charms suspended from polished gold sleepers.',
+    description:
+      'Individually matched for mirror luster and soft ivory overtones, these detachable pearl drops transform from minimal daytime hoops to evening elegance in seconds.',
+    specs: {
+      material: '18k Yellow Gold · AAA Freshwater Pearls',
+      dimensions: '8–8.5mm organic pearl · 18mm total drop',
+      weight: '2.8g per pair',
+      origin: 'Hand-assembled in Copenhagen',
+    },
+  },
+  {
+    id: 'znv-07',
+    slug: 'elise-hinged-oval-cuff',
+    name: 'Elise Hinged Cuff',
+    category: 'Bracelets',
+    metal: 'Rose Gold',
+    availableMetals: ['Rose Gold', '18k Gold', 'Sterling Silver'],
+    price: 890,
+    inStock: true,
+    tag: 'Best Seller',
+    signatureGroups: ['Best Sellers', 'Minimalist Essentials'],
+    collections: ['celestial-pave', 'atelier-essentials'],
+    featuredRank: 7,
+    sizes: ['Small (15cm)', 'Medium (16.5cm)', 'Large (18cm)'],
+    sizeLabel: 'Wrist Size',
+    primaryImage: {
+      src: braceletsCuffImg,
+      alt: 'Elise slim hinged oval cuff bracelet in 18k rose gold',
+      objectPosition: '46% 42%',
+      scale: 1.22,
+    },
+    secondaryImage: {
+      src: braceletsCuffImg,
+      alt: 'Elise rose gold cuff paired with diamond tennis line',
+      objectPosition: '50% 54%',
+      scale: 1.0,
+    },
+    gallery: [
+      {
+        src: braceletsCuffImg,
+        alt: 'Elise Hinged Cuff curved oval profile',
+        objectPosition: '46% 42%',
+        scale: 1.22,
+      },
+      {
+        src: braceletsCuffImg,
+        alt: 'Elise Hinged Cuff stacked with tennis bracelet',
+        objectPosition: '50% 54%',
+        scale: 1.0,
+      },
+    ],
+    shortDescription: 'Ergonomic oval bangle cast in warm 18k rose gold with a flush push-button hinge.',
+    description:
+      'Shaped to mirror the natural contour of the wrist bone, the Elise Hinged Cuff slips on cleanly with zero overhang and pairs effortlessly beside watches or fine chains.',
+    specs: {
+      material: 'Solid 18k Rose Gold',
+      dimensions: '3.2mm sculpted width · oval profile',
+      weight: '11.4g (Medium)',
+      origin: 'Finished in Milan',
+    },
+  },
+  {
+    id: 'znv-08',
+    slug: 'serene-pave-eternity-band',
+    name: 'Serene Pavé Eternity Band',
+    category: 'Rings',
+    metal: '18k Gold',
+    availableMetals: ['18k Gold', 'Rose Gold', 'Platinum'],
+    price: 740,
+    inStock: true,
+    signatureGroups: ['Minimalist Essentials', 'Best Sellers'],
+    collections: ['solstice-gold', 'celestial-pave'],
+    featuredRank: 8,
+    sizes: ['5', '6', '7', '8', '9'],
+    sizeLabel: 'Ring Size (US)',
+    primaryImage: {
+      src: ringsGoldImg,
+      alt: 'Serene Pavé Eternity Band in 18k yellow gold with full circle diamonds',
+      objectPosition: '52% 66%',
+      scale: 1.32,
+    },
+    secondaryImage: {
+      src: ringsGoldImg,
+      alt: 'Serene Eternity Band stacked beneath oval solitaire ring',
+      objectPosition: '48% 50%',
+      scale: 1.0,
+    },
+    gallery: [
+      {
+        src: ringsGoldImg,
+        alt: 'Serene Pavé Eternity Band diamond detail',
+        objectPosition: '52% 66%',
+        scale: 1.32,
+      },
+      {
+        src: ringsGoldImg,
+        alt: 'Serene Pavé Eternity Band stacked styling',
+        objectPosition: '48% 50%',
+        scale: 1.0,
+      },
+    ],
+    shortDescription: 'Whisper-thin full-circle micro-pavé diamond ring crafted for seamless stacking.',
+    description:
+      'Forty-two matched round brilliant diamonds wrap completely around the finger in delicate scalloped prongs, creating an uninterrupted ribbon of quiet fire.',
+    specs: {
+      material: 'Solid 18k Yellow Gold',
+      stone: '0.45ctw Micro-Pavé Diamonds · F Color · VS',
+      dimensions: '1.6mm band width · 1.4mm height',
+      weight: '1.9g (Size 6)',
+      origin: 'Conflict-free · Finished in Antwerp',
+    },
+  },
+  {
+    id: 'znv-09',
+    slug: 'onda-silver-wave-band',
+    name: 'Onda Sculptural Band',
+    category: 'Rings',
+    metal: 'Sterling Silver',
+    availableMetals: ['Sterling Silver', 'Platinum', '18k Gold'],
+    price: 165,
+    inStock: true,
+    tag: 'New Arrival',
+    isNew: true,
+    signatureGroups: ['New Arrivals', 'Minimalist Essentials'],
+    collections: ['heirloom-platinum', 'atelier-essentials'],
+    featuredRank: 9,
+    sizes: ['5', '6', '7', '8', '9'],
+    sizeLabel: 'Ring Size (US)',
+    primaryImage: {
+      src: atelierPlatinumImg,
+      alt: 'Onda Sculptural Band in mirror-polished sterling silver',
+      objectPosition: '74% 38%',
+      scale: 1.28,
+    },
+    secondaryImage: {
+      src: atelierPlatinumImg,
+      alt: 'Onda band paired with platinum bezel and diamond studs',
+      objectPosition: '50% 50%',
+      scale: 1.0,
+    },
+    gallery: [
+      {
+        src: atelierPlatinumImg,
+        alt: 'Onda Sculptural Band curved silhouette',
+        objectPosition: '74% 38%',
+        scale: 1.28,
+      },
+      {
+        src: atelierPlatinumImg,
+        alt: 'Onda band full collection arrangement',
+        objectPosition: '50% 50%',
+        scale: 1.0,
+      },
+    ],
+    shortDescription: 'Fluid undulating sterling silver ring hand-buffed to a liquid mirror finish.',
+    description:
+      'Designed to echo wind-carved coastal dunes, the Onda ring gently hugs the contour of neighbouring solitaires or stands cleanly on its own.',
+    specs: {
+      material: 'Recycled 925 Sterling Silver (Rhodium-protected)',
+      dimensions: '2.4–4.2mm graduated width',
+      weight: '4.1g (Size 6)',
+      origin: 'Finished in Copenhagen',
+    },
+  },
+  {
+    id: 'znv-10',
+    slug: 'claire-platinum-diamond-studs',
+    name: 'Claire Diamond Studs',
+    category: 'Earrings',
+    metal: 'Platinum',
+    availableMetals: ['Platinum', '18k Gold', 'Rose Gold'],
+    price: 980,
+    inStock: true,
+    signatureGroups: ['Best Sellers', 'Minimalist Essentials'],
+    collections: ['heirloom-platinum', 'celestial-pave'],
+    featuredRank: 10,
+    sizes: ['0.50ctw', '1.00ctw', '1.50ctw'],
+    sizeLabel: 'Total Carat Weight',
+    primaryImage: {
+      src: atelierPlatinumImg,
+      alt: 'Claire four-prong diamond stud earrings in 950 platinum',
+      objectPosition: '68% 72%',
+      scale: 1.32,
+    },
+    secondaryImage: {
+      src: atelierPlatinumImg,
+      alt: 'Claire diamond studs alongside platinum bezel ring',
+      objectPosition: '50% 52%',
+      scale: 1.0,
+    },
+    gallery: [
+      {
+        src: atelierPlatinumImg,
+        alt: 'Claire Diamond Studs macro basket detail',
+        objectPosition: '68% 72%',
+        scale: 1.32,
+      },
+      {
+        src: atelierPlatinumImg,
+        alt: 'Claire Diamond Studs full stone table layout',
+        objectPosition: '50% 52%',
+        scale: 1.0,
+      },
+    ],
+    shortDescription: 'Matched pair of brilliant round diamonds in low-set platinum martini baskets.',
+    description:
+      'Engineered to sit flush against the earlobe with zero forward droop. Secured with precision screw-back posts for everyday peace of mind.',
+    specs: {
+      material: 'Solid 950 Platinum',
+      stone: 'Matched F Color · VS1 Round Diamonds',
+      dimensions: '4-prong open martini setting · screw backs',
+      weight: '1.8g per pair (1.00ctw)',
+      origin: 'Conflict-free · Finished in Zurich',
+    },
+  },
+  {
+    id: 'znv-11',
+    slug: 'solaris-fine-collar-chain',
+    name: 'Solaris Fine Chain',
+    category: 'Necklaces',
+    metal: 'Rose Gold',
+    availableMetals: ['Rose Gold', '18k Gold', 'Sterling Silver'],
+    price: 245,
+    inStock: false,
+    stockNote: 'Next atelier batch ships January 14',
+    signatureGroups: ['Minimalist Essentials'],
+    collections: ['solstice-gold', 'atelier-essentials'],
+    featuredRank: 11,
+    sizes: ['16"', '18"', '20"'],
+    sizeLabel: 'Chain Length',
+    primaryImage: {
+      src: heroEditorialImg,
+      alt: 'Solaris fine chain necklace draped over warm travertine stone',
+      objectPosition: '76% 52%',
+      scale: 1.24,
+    },
+    secondaryImage: {
+      src: necklacesPendantImg,
+      alt: 'Solaris delicate box link detail on stone surface',
+      objectPosition: '40% 42%',
+      scale: 1.2,
+    },
+    gallery: [
+      {
+        src: heroEditorialImg,
+        alt: 'Solaris Fine Chain travertine drape view',
+        objectPosition: '76% 52%',
+        scale: 1.24,
+      },
+      {
+        src: necklacesPendantImg,
+        alt: 'Solaris Fine Chain link reflection',
+        objectPosition: '40% 42%',
+        scale: 1.2,
+      },
+    ],
+    shortDescription: 'Fluid diamond-cut cable chain ideal for solo minimal wear or pendant layering.',
+    description:
+      'Facets along each delicate link subtly shimmer without overpowering pendants. Completed with an adjustable sizing jump ring and hallmark tag.',
+    specs: {
+      material: 'Solid 18k Rose Gold',
+      dimensions: '1.1mm link gauge · lobster clasp',
+      weight: '2.1g (18" length)',
+      origin: 'Finished in Vicenza',
+    },
+  },
+  {
+    id: 'znv-12',
+    slug: 'aria-station-diamond-necklace',
+    name: 'Aria Solitaire Drop Necklace',
+    category: 'Necklaces',
+    metal: 'Platinum',
+    availableMetals: ['Platinum', '18k Gold', 'Rose Gold'],
+    price: 540,
+    inStock: true,
+    tag: 'New Arrival',
+    isNew: true,
+    signatureGroups: ['New Arrivals'],
+    collections: ['heirloom-platinum', 'celestial-pave'],
+    featuredRank: 12,
+    sizes: ['16"', '18"'],
+    sizeLabel: 'Chain Length',
+    primaryImage: {
+      src: necklacesPendantImg,
+      alt: 'Aria Solitaire Drop Necklace close-up bezel detail',
+      objectPosition: '48% 55%',
+      scale: 1.34,
+    },
+    secondaryImage: {
+      src: necklacesPendantImg,
+      alt: 'Aria necklace full travertine composition',
+      objectPosition: '50% 50%',
+      scale: 1.0,
+    },
+    gallery: [
+      {
+        src: necklacesPendantImg,
+        alt: 'Aria Solitaire Drop macro view',
+        objectPosition: '48% 55%',
+        scale: 1.34,
+      },
+      {
+        src: necklacesPendantImg,
+        alt: 'Aria Solitaire Drop full framing',
+        objectPosition: '50% 50%',
+        scale: 1.0,
+      },
+    ],
+    shortDescription: 'Contemporary east-west inspired floating diamond framed in cool luminous platinum.',
+    description:
+      'Crafted to rest softly at the collarbone hollow, the Aria pendant captures light from both front and back through its open architectural gallery.',
+    specs: {
+      material: 'Solid 950 Platinum',
+      stone: '0.25ct Round Diamond · F Color · VVS2',
+      dimensions: '4.8mm bezel · 0.85mm fine chain',
+      weight: '2.8g (16" length)',
+      origin: 'Conflict-free · Finished in Zurich',
+    },
+  },
+];
+
+export const FREE_SHIPPING_THRESHOLD = 150;
+export const STANDARD_SHIPPING_FEE = 18;
+
+export const formatPrice = (amount: number): string =>
+  new Intl.NumberFormat('en-US', {
+    style: 'currency',
+    currency: 'USD',
+    minimumFractionDigits: 0,
+    maximumFractionDigits: 0,
+  }).format(amount);

@@ -1,0 +1,6 @@
+{
+  "name": "Zenvia — Fine Jewelry Atelier",
+  "description": "Timeless fine jewelry crafted in 18k gold, rose gold, sterling silver, and platinum. Conflict-free diamonds, lifetime warranty, and complimentary insured shipping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
